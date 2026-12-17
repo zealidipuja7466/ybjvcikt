@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 
                 runHackerTerminal(() => {
                     hackerModal.classList.remove('visible');
-
+                    
                     setTimeout(() => {
                         if (profileLoaderOverlay) {
                             profileLoaderOverlay.classList.add('visible');
